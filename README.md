@@ -53,8 +53,8 @@ If you know of any particularly useful blog posts, talks, slides, etc. that belo
 
 Tools whose primary or sole purpose is to feed data into InfluxDB.
 
-* [k6](https://github.com/loadimpact/k6) ⭐ 32,431 | 🐛 774 | 🌐 Go | 📅 2026-11-27 - A modern load testing tool, using Go and JavaScript
-* [Telegraf](https://github.com/influxdata/telegraf) ⭐ 17,924 | 🐛 432 | 🌐 Go | 📅 2026-11-27 - (Official) plugin-driven server agent for reporting metrics into InfluxDB
+* [k6](https://github.com/loadimpact/k6) ⭐ 32,433 | 🐛 776 | 🌐 Go | 📅 2026-11-28 - A modern load testing tool, using Go and JavaScript
+* [Telegraf](https://github.com/influxdata/telegraf) ⭐ 17,927 | 🐛 431 | 🌐 Go | 📅 2026-11-27 - (Official) plugin-driven server agent for reporting metrics into InfluxDB
 * [influxdb-logger](https://github.com/codersaur/SmartThings/tree/master/smartapps/influxdb-logger) ⭐ 320 | 🐛 54 | 🌐 Groovy | 📅 2024-04-18 - SmartApp to log [SmartThings](https://www.smartthings.com/) device attributes to an InfluxDB database
 * [snmpcollector](https://github.com/toni-moreno/snmpcollector) ⭐ 304 | 🐛 44 | 🌐 Go | 📅 2023-12-18 - A full featured Generic SNMP data collector with Web Administration Interface for InfluxDB
 * [vsphere-influxdb-go](https://github.com/Oxalide/vsphere-influxdb-go) ⭐ 208 | 🐛 21 | 🌐 Go | 📅 2020-04-01 - Collect VMware vSphere, vCenter and ESXi performance metrics and send them to InfluxDB
@@ -83,13 +83,13 @@ Tools whose primary or sole purpose is to feed data into InfluxDB.
 
 Tools that generate data that feed into multiple backends, InfluxDB included.
 
-* [Glances](https://github.com/nicolargo/glances) ⭐ 34,017 | 🐛 107 | 🌐 Python | 📅 2026-11-28 - Glances an Eye on your system
-* [cAdvisor](https://github.com/google/cadvisor) ⭐ 19,558 | 🐛 80 | 🌐 Go | 📅 2026-11-20 - Analyzes resource usage and performance characteristics of running containers
+* [Glances](https://github.com/nicolargo/glances) ⭐ 34,019 | 🐛 103 | 🌐 Python | 📅 2026-11-29 - Glances an Eye on your system
+* [cAdvisor](https://github.com/google/cadvisor) ⭐ 19,561 | 🐛 80 | 🌐 Go | 📅 2026-11-20 - Analyzes resource usage and performance characteristics of running containers
 * [gatling](https://github.com/gatling/gatling) ⭐ 6,968 | 🐛 15 | 🌐 Scala | 📅 2026-11-26 - Async Scala-Akka-Netty based Stress Tool
 * [Riemann](https://github.com/riemann/riemann) ⭐ 4,266 | 🐛 30 | 🌐 Clojure | 📅 2026-04-05 - A network event stream processing system, in Clojure
 * [heka](https://github.com/mozilla-services/heka) ⚠️ Archived - General purpose data collection and processing tool
 * [heapster](https://github.com/kubernetes-retired/heapster) ⚠️ Archived - Monitor container resource usage of a [Kubernetes](https://kubernetes.io/) cluster
-* [statsite](https://github.com/statsite/statsite) ⭐ 1,816 | 🐛 28 | 🌐 C | 📅 2021-06-11 - C implementation of statsd
+* [statsite](https://github.com/statsite/statsite) ⭐ 1,815 | 🐛 28 | 🌐 C | 📅 2021-06-11 - C implementation of statsd
 * [jmxtrans](https://github.com/jmxtrans/jmxtrans) ⭐ 1,700 | 🐛 138 | 🌐 Java | 📅 2022-09-05 - Effectively the missing connector between speaking to a JVM via JMX on one end and whatever logging / monitoring / graphing package that you can dream up on the other end.
 * [logary](https://github.com/logary/logary) ⭐ 530 | 🐛 71 | 🌐 F# | 📅 2023-05-18 - High performance, multi-target logging, metric and health-check library for mono and .Net
 * [logagent](https://github.com/sematext/logagent-js) ⭐ 390 | 🐛 43 | 🌐 JavaScript | 📅 2024-09-12 - is a modern, open-source, light-weight log shipper. Logagent includes [influxdb input plugin](https://sematext.com/docs/logagent/input-plugin-influxdb-http/) and [influxdb output plugin](https://sematext.com/docs/logagent/output-plugin-influxdb/) and many other [integrations](https://sematext.com/docs/logagent/plugins/)
@@ -124,7 +124,7 @@ Libraries to collect data and feed into InfluxDB.
 Hooks for other logging libraries to output to InfluxDB.
 
 * [go-metrics-influxdb](https://github.com/vrischmann/go-metrics-influxdb) ⚠️ Archived - A reporter for the [go-metrics library](https://github.com/rcrowley/go-metrics) ⚠️ Archived which will post the metrics to InfluxDB
-* [logrus\_influxdb](https://github.com/Abramovic/logrus_influxdb) ⭐ 26 | 🐛 3 | 🌐 Go | 📅 2019-12-25 - InfluxDB Hook for [Logrus](https://github.com/Sirupsen/logrus) ⭐ 25,777 | 🐛 68 | 🌐 Go | 📅 2026-11-18
+* [logrus\_influxdb](https://github.com/Abramovic/logrus_influxdb) ⭐ 26 | 🐛 3 | 🌐 Go | 📅 2019-12-25 - InfluxDB Hook for [Logrus](https://github.com/Sirupsen/logrus) ⭐ 25,779 | 🐛 68 | 🌐 Go | 📅 2026-11-18
 
 ### Plugins
 
@@ -142,7 +142,7 @@ Plugins to allow other standalone tools to send their data into InfluxDB.
 * [sidekiq-influxdb](https://github.com/vassilevsky/sidekiq-influxdb) ⭐ 18 | 🐛 0 | 🌐 Ruby | 📅 2026-06-05 - A [Sidekiq](https://sidekiq.org/) middleware to send job execution metrics to InfluxDB
 * [mod-influxdb](https://github.com/savoirfairelinux/mod-influxdb) ⭐ 13 | 🐛 12 | 🌐 Python | 📅 2019-05-23 - [Shinken](http://www.shinken-monitoring.org/) module for exporting data to InfluxDB
 * [snap-plugin-publisher-influxdb](https://github.com/intelsdi-x/snap-plugin-publisher-influxdb) ⚠️ Archived - Publishes [snap](https://github.com/intelsdi-x/snap) ⚠️ Archived metrics to InfluxDB
-* [embulk-output-influxdb](https://github.com/joker1007/embulk-output-influxdb) ⭐ 2 | 🐛 1 | 🌐 Ruby | 📅 2017-02-16 - InfluxDB output plugin for [Embulk](https://github.com/embulk/embulk) ⭐ 1,782 | 🐛 167 | 🌐 Java | 📅 2026-10-08
+* [embulk-output-influxdb](https://github.com/joker1007/embulk-output-influxdb) ⭐ 2 | 🐛 1 | 🌐 Ruby | 📅 2017-02-16 - InfluxDB output plugin for [Embulk](https://github.com/embulk/embulk) ⭐ 1,781 | 🐛 167 | 🌐 Java | 📅 2026-10-08
 * [logagent influx input plugin](https://sematext.com/docs/logagent/input-plugin-influxdb-http/) - Logagent plugin to receive data via Influx Line Protocol
 * [logagent InfluxDB output plugin](https://sematext.com/docs/logagent/input-plugin-influxdb-http/) - Plugin to send data via Influx Line Protocol
 
@@ -158,7 +158,7 @@ Tools to import a fixed set of data into InfluxDB.
 
 ### Dashboards and visualization
 
-* [grafana](https://github.com/grafana/grafana) ⭐ 78,225 | 🐛 3,272 | 🌐 Go | 📅 2026-11-28 - Gorgeous metric viz, dashboards & editors for Graphite, InfluxDB & OpenTSDB
+* [grafana](https://github.com/grafana/grafana) ⭐ 78,313 | 🐛 3,265 | 🌐 Go | 📅 2026-11-29 - Gorgeous metric viz, dashboards & editors for Graphite, InfluxDB & OpenTSDB
 * [Chronograf](https://github.com/influxdata/chronograf) ⭐ 1,568 | 🐛 53 | 🌐 TypeScript | 📅 2026-11-25 - Official InfluxDB data visualization tool
 * [facette](https://github.com/facette/facette) ⭐ 1,155 | 🐛 41 | 🌐 Go | 📅 2021-10-05 - Time series data visualization and graphing software
 * [InfluxDB Studio](https://github.com/CymaticLabs/InfluxDBStudio) ⭐ 931 | 🐛 50 | 🌐 C# | 📅 2022-12-07 - InfluxDB Studio is a UI management tool, its inspiration comes from other similar SQL database management tools (use InfluxData.Net run on MS Windows)
@@ -213,19 +213,19 @@ Projects that don't seem to fit in any other category.
 
 ### Awesome lists that include links to InfluxDB
 
-* [awesome-go](https://github.com/avelino/awesome-go) ⭐ 196,458 | 🐛 97 | 🌐 Go | 📅 2026-11-28
-* [awesome-sysadmin](https://github.com/kahun/awesome-sysadmin) ⭐ 24,367 | 🐛 275 | 📅 2024-03-26
+* [awesome-go](https://github.com/avelino/awesome-go) ⭐ 196,634 | 🐛 97 | 🌐 Go | 📅 2026-11-28
+* [awesome-sysadmin](https://github.com/kahun/awesome-sysadmin) ⭐ 24,364 | 🐛 275 | 📅 2024-03-26
 * [awesome-bigdata](https://github.com/onurakpolat/awesome-bigdata) ⭐ 14,751 | 🐛 1 | 📅 2026-11-13
-* [awesome-microservices](https://github.com/mfornos/awesome-microservices) ⭐ 14,596 | 🐛 30 | 📅 2026-08-20
-* [awesome-data-engineering](https://github.com/igorbarinov/awesome-data-engineering) ⭐ 9,300 | 🐛 29 | 📅 2026-11-25
-* [awesome-home-assistant](https://github.com/frenck/awesome-home-assistant) ⭐ 8,722 | 🐛 36 | 🌐 Python | 📅 2026-11-27
+* [awesome-microservices](https://github.com/mfornos/awesome-microservices) ⭐ 14,597 | 🐛 30 | 📅 2026-08-20
+* [awesome-data-engineering](https://github.com/igorbarinov/awesome-data-engineering) ⭐ 9,302 | 🐛 31 | 📅 2026-11-25
+* [awesome-home-assistant](https://github.com/frenck/awesome-home-assistant) ⭐ 8,724 | 🐛 36 | 🌐 Python | 📅 2026-11-27
 * [awesome-db](https://github.com/numetriclabz/awesome-db) ⭐ 1,377 | 🐛 40 | 📅 2024-03-04
-* [awesome-dashboard](https://github.com/obazoud/awesome-dashboard) ⭐ 1,198 | 🐛 12 | 📅 2026-11-09
+* [awesome-dashboard](https://github.com/obazoud/awesome-dashboard) ⭐ 1,199 | 🐛 12 | 📅 2026-11-28
 
 ### Lists of awesome lists that include awesome-influxdb
 
-* [awesome](https://github.com/sindresorhus/awesome) ⭐ 544,169 | 🐛 103 | 📅 2026-09-02
-* [lists](https://github.com/jnv/lists) ⭐ 11,684 | 🐛 10 | 📅 2026-11-05
+* [awesome](https://github.com/sindresorhus/awesome) ⭐ 544,719 | 🐛 103 | 📅 2026-09-02
+* [lists](https://github.com/jnv/lists) ⭐ 11,688 | 🐛 10 | 📅 2026-11-05
 
 ## License
 
@@ -235,4 +235,4 @@ To the extent possible under law, the authors and contributors have waived all c
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-28._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-29._

@@ -611,11 +611,11 @@
                     "id": 54400687,
                     "language": "Go",
                     "license": "AGPL-3.0",
-                    "last_commit": "2026-11-27T15:01:40Z",
-                    "open_issues": 774,
+                    "last_commit": "2026-11-28T21:02:42Z",
+                    "open_issues": 776,
                     "owner": "grafana",
                     "repo": "k6",
-                    "stars": 32431,
+                    "stars": 32433,
                     "topics": [
                       "es6",
                       "go",
@@ -643,10 +643,10 @@
                     "language": "Go",
                     "license": "MIT",
                     "last_commit": "2026-11-27T17:28:19Z",
-                    "open_issues": 432,
+                    "open_issues": 431,
                     "owner": "influxdata",
                     "repo": "telegraf",
-                    "stars": 17924,
+                    "stars": 17927,
                     "topics": [
                       "golang",
                       "hacktoberfest",
@@ -1172,11 +1172,11 @@
                     "id": 2909429,
                     "language": "Python",
                     "license": "NOASSERTION",
-                    "last_commit": "2026-11-28T11:20:09Z",
-                    "open_issues": 107,
+                    "last_commit": "2026-11-29T09:10:13Z",
+                    "open_issues": 103,
                     "owner": "nicolargo",
                     "repo": "glances",
-                    "stars": 34017,
+                    "stars": 34019,
                     "topics": [
                       "monitoring",
                       "multi-platform",
@@ -1206,7 +1206,7 @@
                     "open_issues": 80,
                     "owner": "google",
                     "repo": "cadvisor",
-                    "stars": 19558,
+                    "stars": 19561,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T15:38:03.904Z"
@@ -1318,7 +1318,7 @@
                     "open_issues": 0,
                     "owner": "kubernetes-retired",
                     "repo": "heapster",
-                    "stars": 2623,
+                    "stars": 2622,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T15:38:03.904Z"
@@ -1339,7 +1339,7 @@
                     "open_issues": 28,
                     "owner": "statsite",
                     "repo": "statsite",
-                    "stars": 1816,
+                    "stars": 1815,
                     "topics": [
                       "aggregated-metrics",
                       "stats",
@@ -2229,11 +2229,11 @@
                 "id": 15111821,
                 "language": "Go",
                 "license": "AGPL-3.0",
-                "last_commit": "2026-11-28T11:39:22Z",
-                "open_issues": 3272,
+                "last_commit": "2026-11-29T12:01:58Z",
+                "open_issues": 3265,
                 "owner": "grafana",
                 "repo": "grafana",
-                "stars": 78225,
+                "stars": 78313,
                 "topics": [
                   "alerting",
                   "analytics",
@@ -2883,7 +2883,7 @@
                 "open_issues": 97,
                 "owner": "avelino",
                 "repo": "awesome-go",
-                "stars": 196458,
+                "stars": 196634,
                 "topics": [
                   "awesome",
                   "awesome-list",
@@ -2911,7 +2911,7 @@
                 "open_issues": 275,
                 "owner": "kahun",
                 "repo": "awesome-sysadmin",
-                "stars": 24367,
+                "stars": 24364,
                 "topics": []
               },
               "first_seen": "2026-08-28T15:38:03.904Z"
@@ -2969,7 +2969,7 @@
                 "open_issues": 30,
                 "owner": "mfornos",
                 "repo": "awesome-microservices",
-                "stars": 14596,
+                "stars": 14597,
                 "topics": [
                   "awesome",
                   "cloud-computing",
@@ -2993,10 +2993,10 @@
                 "language": null,
                 "license": "CC0-1.0",
                 "last_commit": "2026-11-25T21:10:58Z",
-                "open_issues": 29,
+                "open_issues": 31,
                 "owner": "igorbarinov",
                 "repo": "awesome-data-engineering",
-                "stars": 9300,
+                "stars": 9302,
                 "topics": [
                   "awesome",
                   "awesome-list"
@@ -3020,7 +3020,7 @@
                 "open_issues": 36,
                 "owner": "frenck",
                 "repo": "awesome-home-assistant",
-                "stars": 8722,
+                "stars": 8724,
                 "topics": [
                   "awesome",
                   "awesome-list",
@@ -3074,11 +3074,11 @@
                 "id": 24758659,
                 "language": null,
                 "license": null,
-                "last_commit": "2026-11-09T19:47:10Z",
+                "last_commit": "2026-11-28T15:49:59Z",
                 "open_issues": 12,
                 "owner": "obazoud",
                 "repo": "awesome-dashboard",
-                "stars": 1198,
+                "stars": 1199,
                 "topics": [
                   "awesome",
                   "awesome-list",
@@ -3110,7 +3110,7 @@
                 "open_issues": 103,
                 "owner": "sindresorhus",
                 "repo": "awesome",
-                "stars": 544169,
+                "stars": 544719,
                 "topics": [
                   "awesome",
                   "awesome-list",
@@ -3137,7 +3137,7 @@
                 "open_issues": 10,
                 "owner": "jnv",
                 "repo": "lists",
-                "stars": 11684,
+                "stars": 11688,
                 "topics": [
                   "awesome",
                   "awesome-list",
@@ -3158,7 +3158,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T12:15:29.312Z",
+    "last_updated": "2026-11-29T12:29:17.547Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome projects, libraries, tools, etc. related to InfluxDB",
